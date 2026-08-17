@@ -5,7 +5,7 @@
 
 
 <div align="center">
- <img src="poom.jpg" width="400">
+ <img src="../images/thawiphop-koedhan.jpg" width="400">
 </div>
 
 - - -
