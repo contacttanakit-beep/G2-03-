@@ -4,9 +4,7 @@
 
 
 
-<div align="center">
- <img src="poom.jpg" width="400">
-</div>
+![รูปภูมิ](../images/poom.jpg)
 
 - - -
 
