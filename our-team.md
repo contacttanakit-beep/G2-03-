@@ -167,9 +167,7 @@ https://www.instagram.com/zxcvcb._
 
 
 
-<div align="center">
- <img src="Design%20Thinking%20G2-03/poom.jpg" width="400">
-</div>
+![รูปภูมิ](images/poom.jpg)
 
 - - -
 
@@ -202,7 +200,7 @@ https://www.instagram.com/zxcvcb._
 
 # **อนัญญา หิรัญสุขสันต์ (ต้นหลิว) PROFILE**
 
-![อนัญญา หิรัญสุขสันต์ (ต้นหลิว)](tonlew%20photo.png)
+![รูปต้นหลิว](images/tonlew.png)
 
 ## **ชื่อ–นามสกุลและชื่อเล่นคืออะไร?**
 •  อนัญญา หิรัญสุขสันต์ (ต้นหลิว)
