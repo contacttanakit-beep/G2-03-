@@ -16,7 +16,7 @@
 
 | ขั้นตอน | ผู้รับผิดชอบหลัก | งานที่จัดทำ |
 |---|---|---|
-| 01 — Empathize | โชกุน, จิ๋วหลิว, ปังปัง | Interview Script, Interview Results, Persona, Journey Map, Say–Do–Think–Feel และ What–How–Why |
+| 01 — Empathize | โชกุน, จิ๋วหลิว, ปังปัง, คุณ | Interview Script, Interview Results, Persona, Journey Map, Say–Do–Think–Feel และ What–How–Why |
 | 02 — Define | ปังปัง, ภูมิ | Insights, POV, Five Whys และ How Might We |
 | 03 — Ideate | ภูมิ, ต้นหลิว | Brainstorming และ Idea Selection |
 | 04 — Prototype | ต้นหลิว โดยมีสมาชิกทุกคนช่วยให้ความคิดเห็น | ออกแบบแนวคิด Clean Water Station และเตรียมต้นแบบสำหรับทดสอบ |
