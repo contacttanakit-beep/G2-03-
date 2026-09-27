@@ -1,5 +1,7 @@
 # Test Script - Clean Water Station
 
+![สไลด์ Test Script](images/test-script-slide.png)
+
 ## วัตถุประสงค์การทดสอบ
 
 1. ตรวจว่าผู้ใช้ค้นหา Water Station ได้ง่ายหรือไม่
